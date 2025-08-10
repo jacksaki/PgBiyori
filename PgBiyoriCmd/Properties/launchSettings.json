@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PgBiyoriCmd": {
+      "commandName": "Project",
+      "commandLineArgs": "c -a public -t t_comn_aut_inf_rel"
+    }
+  }
+}
